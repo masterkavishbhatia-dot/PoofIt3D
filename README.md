@@ -1,9 +1,10 @@
-# ✦ PoofIt3D
-### From a 2D Sketch to a Textured 3D Creation
+# PoofIt3D
 
-<p align="center">
-  <strong>Draw. Enhance. Evaluate. Reconstruct. Explore.</strong>
-</p>
+Turn a freehand sketch into a **textured 3D model**. Draw in the browser or upload an outline, compare three generated images, then choose one to reconstruct and download as a GLB file.
+
+![Racecar sketch and three generated designs](doc_racecar_grid.png)
+
+[Project gallery](#gallery) · [3D setup](docs/3d-setup.md) · [Original repository](https://github.com/kakashsunny/PoofIt3D)
 
 <p align="center">
   <img src="https://img.shields.io/badge/TechZephyr-4.0-blueviolet?style=for-the-badge" alt="TechZephyr 4.0" />
@@ -47,25 +48,23 @@ PoofIt3D combines:
 | 06 · Explore | Inspect the object in an interactive Three.js viewer. |
 | 07 · Export | Download the textured 3D asset as a GLB file. |
 
+<a id="gallery"></a>
+
 ## 03 · Project Gallery
 
 ### Sketch-to-image results
 
 Each row shows the **hand-drawn sketch** followed by **three generated variations**.
 
-**Racecar**
-
-![Racecar: sketch and three generated variations](docs/results/racecar_grid.png)
-
 **Person**
 
-![Person: sketch and three generated variations](docs/results/person_grid.png)
+![Person: sketch and three generated variations](doc_person_grid.png)
 
 **Camel**
 
-![Camel: sketch and three generated variations](docs/results/camel_grid.png)
+![Camel: sketch and three generated variations](doc_camel_grid.png)
 
-A fourth sketch, **House**, was also reconstructed; its model is listed below.
+The table includes the racecar shown above and a fourth sketch of a house.
 
 ### Reconstructed 3D assets
 
@@ -78,17 +77,8 @@ All four objects were reconstructed and exported as textured GLB models. Every f
 | Person | 8,049 | 12,068 | 1.19 MB | 71.20 s |
 | House | 19,901 | 28,420 | 1.89 MB | 77.00 s |
 
-<details>
-<summary><strong>Explore the exported 3D models</strong></summary>
+**Inspect a model locally** — After reconstruction, download the GLB from the viewer. In Blender, choose *File → Import → glTF 2.0* to inspect its mesh and texture. The sample GLBs in the table are not bundled with this repository.
 
-- Racecar — [`racecar.glb`](docs/results/racecar.glb)
-- Camel — [`camel.glb`](docs/results/camel.glb)
-- Person — [`person.glb`](docs/results/person.glb)
-- House — [`house.glb`](docs/results/house.glb)
-
-Open any file in an online glTF viewer such as <https://gltf-viewer.donmccurdy.com>, or in Blender (*File → Import → glTF 2.0*).
-
-</details>
 
 <sub>Recorded environment: NVIDIA Tesla T4 GPU · InstantMesh Large · grid_res=64. The times above refer to 3D reconstruction only, not the complete workflow.</sub>
 
